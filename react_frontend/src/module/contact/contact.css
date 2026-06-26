@@ -1,0 +1,7 @@
+.message-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Change to 1 or 3 */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word;
+}
